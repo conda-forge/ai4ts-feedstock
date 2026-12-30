@@ -1,5 +1,5 @@
 {% set name = "ai4ts" %}
-{% set version = "0.1" %}
+{% set version = "0.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7232953db9b56c7c7f30bf60f55bdd1f517f167f4c73f0bb714b5ebca1838615
+  sha256: 840fc3896d0c823129f3a2c062fb2023d19eb57b4d9f8225d26551668b12f71b
 
 build:
   noarch: python
